@@ -1,0 +1,7 @@
+{
+  "prompt": "A hyper-realistic, close-up wide angle photo of a stone staircase outdoors. One specific step has been meticulously hand-carved with deep, jagged, nonsensical grooves and ridges that perfectly mirror the dried mud patterns and tread of a specific hiking boot. The carving is so precise it captures accidental pebble indentations. A different person wearing sneakers is attempting to step on it but their flat sole cannot find purchase on the irregular, over-customized surface. Natural sunlight, moss in the cracks, cinematic depth of field, 8k resolution, no text, no diagrams.",
+  "model": "Gemini 3 Flash Image (Nano Banana 2)",
+  "concept": "overfitting",
+  "metaphor": "A stone step carved to perfectly match the unique noise of one specific boot's tread, making it useless (non-generalizable) for any other footwear.",
+  "publish_email": true
+}
